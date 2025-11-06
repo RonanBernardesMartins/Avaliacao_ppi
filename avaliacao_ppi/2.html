@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html, body{
+           font-family: sans-serif;
+           align-items: center;
+           justify-content: center;
+        }
+        .butao{
+            background-color: black;
+            border-radius: 10%;
+            border: 20px solid red;
+            width: 200px;
+            height: 100px;
+            animation: translate 6s linear infinite;
+        }
+        @keyframes translate {
+            from {transform: translate(10%);}
+            to {transform: translate(110%);}
+        }
+    </style>
+</head>
+<body>
+    <h1>Regra CSS</h1>
+    <h2>Uma regra CSS é um conjunto de instuçoes que combina um seletor com uma bloco de declarações.</h2>
+    <h2>Uma Pseudoclasse(:Hover, first-child) CSS: é uma palavra-chave que voce adiciona a um seletor para estilizar um elemento com base em um estado especifico</h2>
+    <h2>Um Pseudoelemento(::before, :after) CSS: é uma palavra-chave que voce adiciona a um seletor para estilizar uma parte especifica de um elemento HTML. <br> Ex: primeira linha ou a primeira letra de um páragrafo</h2>
+    <div class="butao"></div>
+</body>
+</html>

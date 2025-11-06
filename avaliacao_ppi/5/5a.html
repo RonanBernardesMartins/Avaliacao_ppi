@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5a</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+            display: grid;
+            grid-template-areas:
+                "header header header"
+                "menu main aside"
+                "footer footer footer";
+                grid-template-rows: 80px 1fr 60px;
+                grid-template-columns: 200px 1fr 150px;
+                gap: 10px;
+                padding: 10px;
+        }
+        header{
+            grid-area: header;
+            background-color: #f39c12;
+        }
+        nav{
+            grid-area: menu;
+            background-color: #3498db;
+        }
+        main{
+            grid-area: main;
+            background-color: #9b59b6;
+        }
+        aside{
+            grid-area: aside;
+            background-color: aquamarine;
+        }
+        footer {
+            grid-area: footer;
+            background-color: blueviolet;
+        }
+    </style>
+</head>
+<body>
+    <header></header>
+    <nav></nav>
+    <main></main>
+    <aside></aside>
+    <footer></footer>
+</body>
+</html>
